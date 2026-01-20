@@ -1,36 +1,32 @@
-# Chrono Cluster - Fullstack Application
+﻿# Concurrent-Ledger
 
-> ⚡ **Go + Next.js Fullstack** - A production-ready fullstack application template with Go backend and Next.js frontend.
-
-## 📋 Overview
-
-Chrono Cluster is a fullstack web application featuring a Go backend API and Next.js frontend. It demonstrates best practices for building modern web applications with type-safe APIs.
+> **ACID Ledger** - High-concurrency financial ledger system with strict double-entry accounting guarantees.
 
 ---
+
+**Concurrent-Ledger** (formerly Chrono Cluster) is a fullstack web application featuring a Go backend API and Next.js frontend. It demonstrates best practices for building modern web applications with type-safe APIs and atomic transactions.
 
 ## 🛠️ Tech Stack
 
 ### Backend (Go)
-| Technology | Purpose |
-|------------|---------|
-| `echo/v4` | Web framework |
-| `go-sqlite3` | Database |
-| `go-redis/v9` | Caching |
-| `pq` | PostgreSQL driver |
+| Technology   | Purpose             |
+|--------------|---------------------|
+| `Go 1.23+`   | Language            |
+| `echo/v4`    | Web framework       |
+| `go-sqlite3` | Database (Embedded) |
+| `decimal`    | High-precision math |
 
 ### Frontend (Next.js)
-| Technology | Purpose |
-|------------|---------|
-| Next.js | React framework |
-| TypeScript | Type safety |
-| Tailwind CSS | Styling |
-
----
+| Technology   | Purpose         |
+|--------------|-----------------|
+| Next.js      | React framework |
+| TypeScript   | Type safety     |
+| Tailwind CSS | Styling         |
 
 ## 📁 Project Structure
 
 ```
-chrono-cluster/
+Concurrent-Ledger/
 ├── backend/              # Go API server
 │   ├── main.go
 │   ├── handlers/
@@ -42,8 +38,6 @@ chrono-cluster/
 ├── go.mod
 └── go.sum
 ```
-
----
 
 ## 🚀 Getting Started
 
@@ -59,8 +53,6 @@ cd frontend
 npm install
 npm run dev
 ```
-
----
 
 ## 📄 License
 MIT
